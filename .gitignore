@@ -1,0 +1,43 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Resume files and folders
+resume/
+resumes/
+Resume/
+Resumes/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite3
